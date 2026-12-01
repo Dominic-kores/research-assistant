@@ -42,7 +42,7 @@ if (process.env.TRUST_PROXY === "1") {
 
 // Allow the configured frontend to access the API
 const allowedOrigins = [
-  "http://localhost:5173",
+  "https://research-assistant-six-sandy.vercel.app",
   ...(process.env.CLIENT_URL || "")
     .split(",")
     .map((origin) => origin.trim())
