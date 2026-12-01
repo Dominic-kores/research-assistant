@@ -53,9 +53,9 @@ export function getPDFUrl(id) {
 export async function streamResearch(
   topic,
   depth,
+  provider = "tavily",
   onEvent,
-  signal,
-  provider="tavily"
+  signal
 ) {
   const params = new URLSearchParams({
     topic,
