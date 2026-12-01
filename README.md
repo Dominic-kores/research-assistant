@@ -200,7 +200,7 @@ cp .env.example .env
 Configure the backend `.env` file:
 
 ```env
-PORT=5000
+PORT=5003
 
 ANTHROPIC_API_KEY=your_anthropic_api_key
 ANTHROPIC_MODEL=your_supported_claude_model_id
@@ -248,8 +248,8 @@ npm run dev
 | Service | URL |
 |---------|-----|
 | Frontend | http://localhost:5173 |
-| Backend | http://localhost:5000 |
-| Health Check | http://localhost:5000/api/health |
+| Backend | http://localhost:5003 |
+| Health Check | http://localhost:5003/api/health |
 
 ## API Endpoints
 
