@@ -1,6 +1,6 @@
 export const API_BASE = (
   import.meta.env.VITE_API_BASE_URL ||
-  "https://research-assistant-production-49f6ce13.up.railway.app"
+  "https://research-assistant-production-49f6ce13.up.railway.app/api"
 ).replace(/\/+$/, "");
 
 // Reusable JSON request helper
